@@ -85,6 +85,12 @@ The model was evaluated using:
 - ✅ AUC Score
 - ✅ Feature Importance Analysis
 
+### Confusion Matrix
+![Confusion Matrix](images/confusion_matrix.png)
+
+### ROC Curve
+![ROC Curve](images/ROC_curve.png)
+
 ---
 
 ## ✅ Conclusion
